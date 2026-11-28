@@ -1,0 +1,45 @@
+# Python environments
+.venv/
+.venv*/
+venv/
+env/
+ENV/
+
+# Python and tool caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+.ipynb_checkpoints/
+.streamlit/cache/
+
+# Local secrets and environment files
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+secrets.toml
+*.pem
+*.key
+
+# Logs and operating-system files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Exclude serialized artifacts by default; include only the verified pair.
+*.joblib
+!linear_regression_model_reproduced.joblib
+!scaler_reproduced.joblib
+*.pkl
+*.pickle
+*.sav
+
+# Explicit old or duplicate project artifacts
+linear_regression_model.joblib
+linear_regression_model_verified_backup.joblib
+scaler.joblib
